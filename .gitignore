@@ -1,0 +1,13 @@
+# Never commit secrets
+.env
+.env.*
+!.env.example
+
+# Lists contain personal data, never commit them
+lists/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
