@@ -20,11 +20,7 @@ Companion to the video "LinkedIn Outreach is Hard Until You Build This AI System
 3. Open a terminal **inside** the folder and run `claude`. If you start Claude outside the folder, the skills will not load.
 4. Copy `.env.example` to `.env` and paste your keys into the file yourself. Never paste keys into the chat.
 5. Connect HeyReach as a connector in Claude: in HeyReach go to Integrations, open the HeyReach connection, create a new key, then paste the workspace link and the key into Claude's connector settings. Loopster and Apify connect the same way.
-6. Paste this into Claude Code:
-
-```
-Read CLAUDE.md, then run these in order and ask me one question at a time: find-leads, activity-score, linkedin-dm-framework, launch-heyreach. Never send anything. Show me every result before the next step.
-```
+6. Paste the contents of `PROMPT.txt` into Claude Code. It asks every question up front in one message, then runs the whole flow: find leads, score activity, write and QA the sequence, and build the HeyReach campaign as a draft. It never starts the campaign without your yes.
 
 ## Read this before you automate anything
 

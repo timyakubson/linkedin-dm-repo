@@ -1,0 +1,21 @@
+Read CLAUDE.md, then run the whole LinkedIn DM flow for me in one go.
+
+STEP 0, INTAKE. Ask me everything you need in ONE numbered message, then wait for my answers. Ask for:
+1. Who I sell to (job titles, company type, size, locations) and what I sell.
+2. My 2 or 3 buying signals that have already led to closed deals, and how recent the signal must be.
+3. How many leads I want on the first list.
+4. Real facts for the authority-building message: my real case studies, results, and any known people or deals in my niche I can truthfully mention. Never invent any.
+5. My voice: 2 or 3 messages I have sent that got replies, if I have them.
+6. Which HeyReach sending accounts to use.
+7. Which Apify LinkedIn activity actor I use, or whether you should search for one and show me options.
+8. Whether I have already sent this sequence by hand for around a month.
+
+THEN run these in order without stopping for anything else, saying which step you are on:
+1. find-leads: build the list from my signal with Loopster, flag signals older than 30 days, missing fields and anyone already contacted.
+2. activity-score: test the Apify actor on 5 profiles first, show me, then score the full list, propose a cut-off, keep only the active profiles, and flag open vs closed profiles.
+3. linkedin-dm-framework: write the 5-step sequence for the filtered list, then run the QA checklist and rewrite anything that fails. Tell me both warnings from the skill.
+4. launch-heyreach: create the campaign in HeyReach as a DRAFT with the filtered list, the sequence, my accounts, spread-out sends and the daily caps.
+
+Rules: free tools first, ask me before using anything paid. Never invent emails, phone numbers, LinkedIn URLs or case studies. Keys stay in .env. Save lists in lists/. Do not start the campaign.
+
+FINISH with one summary: lead counts after each stage, the full sequence, the draft campaign settings (accounts, daily cap, schedule, exclusions), and anything you flagged. Then ask me for a clear yes before starting the campaign.
